@@ -27,9 +27,9 @@ Le code a fait exactement ce qu'il prévoyait. Le problème vient du choix d'une
 
 > Bonjour,
 >
-> Votre fiche ne précise pas combien de couverts votre salle peut accueillir. Dans ce cas, TheSpoon applique par défaut une limite de 100 couverts par créneau. Les 40 couverts restaient en dessous : rien ne les a bloqués.
+> Votre salle fait 28 places, mais votre fiche TheSpoon ne l'indique pas. Pour les restaurants dans ce cas, c'est notre équipe qui a fixé, le 15 septembre dernier, une limite par défaut de 100 couverts par créneau. Ce chiffre ne vient pas de vous, et il ne tient pas compte de la taille réelle de votre salle. Les 40 couverts de samedi à 20 h restaient sous cette limite : rien ne les a bloqués.
 >
-> Pour que ça ne se reproduise pas, indiquez votre capacité réelle sur votre fiche. Les créneaux pleins seront alors fermés automatiquement. Nous allons aussi revoir ce réglage par défaut de notre côté.
+> Pour que ça ne se reproduise pas, indiquez vos 28 places sur votre fiche. Dès qu'un créneau aura 28 couverts, il sera fermé automatiquement. Nous allons aussi revoir ce réglage par défaut de notre côté.
 >
 > Toutes nos excuses pour la gêne.
 
